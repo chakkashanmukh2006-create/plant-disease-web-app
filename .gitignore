@@ -1,0 +1,14 @@
+# .gitignore
+
+# Node.js
+frontend/node_modules/
+
+# Python/venv
+backend/venv/
+__pycache__/
+
+# Model files (optional if large)
+backend/plant_disease_model.h5
+
+# OS files
+.DS_Store
